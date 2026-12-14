@@ -16,6 +16,7 @@ nav:
       - Inspect and diagnose: cli/inspect.md
       - Shell completion: cli/completion.md
   - Python API: api.md
+  - Write your own plugin: plugins.md
   - Cookbook: cookbook.md
   - Benchmarks: benchmarks.md
   - FAQ: faq.md
